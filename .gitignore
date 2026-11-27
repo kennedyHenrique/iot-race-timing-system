@@ -1,0 +1,32 @@
+# === Segredos e Configurações Locais ===
+firmware/include/secrets.h
+**/local.properties
+# Descomente a linha abaixo se o repositório for público e não quiser expor o JSON do Firebase:
+android-app/app/google-services.json
+
+# === PlatformIO / C++ ===
+**/.pio/
+**/.vscode/.browse.c_cpp.db*
+**/.vscode/c_cpp_properties.json
+**/.vscode/launch.json
+**/.vscode/ipch/
+
+# === Android / Gradle / Kotlin ===
+**/.gradle/
+**/build/
+**/captures/
+**/.navigation/
+**/output.json
+**/*.apk
+**/*.aab
+**/*.ap_
+**/*.dex
+**/*.class
+
+# === IDEs e Sistema Operacional ===
+**/.idea/
+**/*.iml
+**/.kotlin/
+**/.cxx/
+.DS_Store
+Thumbs.db
